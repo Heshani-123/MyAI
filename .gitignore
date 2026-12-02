@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+
+# Debug files
+npm-debug.log*
