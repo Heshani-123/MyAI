@@ -12,3 +12,7 @@ dist/
 
 # Debug files
 npm-debug.log*
+
+
+node_modules/
+.env
